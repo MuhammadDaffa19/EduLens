@@ -1,0 +1,107 @@
+edulens/
+├── public/
+│   ├── logo.svg
+│   └── favicon.ico
+│
+├── src/
+│   ├── assets/
+│   │   ├── images/
+│   │   │   ├── empty-analysis.svg
+│   │   │   ├── school-illustration.svg
+│   │   │   ├── teacher-illustration.svg
+│   │   │   └── upload-excel-illustration.svg
+│   │   │
+│   │   └── icons/
+│   │       ├── excel-icon.svg
+│   │       ├── print-icon.svg
+│   │       └── chart-icon.svg
+│   │
+│   ├── components/
+│   │   ├── layout/
+│   │   │   ├── Sidebar.jsx
+│   │   │   ├── Header.jsx
+│   │   │   └── MainLayout.jsx
+│   │   │
+│   │   ├── ui/
+│   │   │   ├── Button.jsx
+│   │   │   ├── Card.jsx
+│   │   │   ├── Badge.jsx
+│   │   │   ├── EmptyState.jsx
+│   │   │   ├── Input.jsx
+│   │   │   ├── Select.jsx
+│   │   │   ├── Modal.jsx
+│   │   │   └── SectionTitle.jsx
+│   │   │
+│   │   ├── dashboard/
+│   │   │   ├── StatsCard.jsx
+│   │   │   ├── StatsOverview.jsx
+│   │   │   ├── DifficultyChart.jsx
+│   │   │   ├── AnalysisTable.jsx
+│   │   │   └── PrintReportButton.jsx
+│   │   │
+│   │   ├── upload/
+│   │   │   ├── TemplateGenerator.jsx
+│   │   │   ├── ExcelUploadBox.jsx
+│   │   │   ├── ExcelPreviewTable.jsx
+│   │   │   ├── MaxScoreForm.jsx
+│   │   │   ├── UploadStepIndicator.jsx
+│   │   │   └── UploadInstructionCard.jsx
+|   |   |   |__ worduploadbox.jsx
+│   │   │
+│   │   └── print/
+│   │       └── PrintableReport.jsx
+│   │
+│   ├── pages/
+│   │   ├── DashboardPage.jsx
+│   │   ├── UploadExcelPage.jsx
+│   │   └── NotFoundPage.jsx
+│   │
+│   ├── hooks/
+│   │   ├── useExcelReader.js
+│   │   ├── useTemplateGenerator.js
+│   │   ├── useQuestionAnalysis.js
+│   │   ├── useLocalStorage.js
+│   │   └── usePrintReport.js
+│   │
+│   ├── services/
+│   │   ├── templateService.js
+│   │   ├── excelService.js
+│   │   ├── analysisService.js
+│   │   ├── storageService.js
+│   │   └── printService.js
+│   │
+│   ├── utils/
+│   │   ├── constants.js
+│   │   ├── formatters.js
+│   │   ├── validators.js
+│   │   ├── difficultyRules.js
+│   │   └── excelHelpers.js
+│   │
+│   ├── data/
+│   │   └── initialDashboardData.js
+│   │
+│   ├── styles/
+│   │   ├── globals.css
+│   │   └── print.css
+│   │
+│   ├── routes/
+│   │   └── AppRoutes.jsx
+│   │
+│   ├── App.jsx
+│   └── main.jsx
+│
+├── .gitignore
+├── index.html
+├── package.json
+├── vite.config.js
+├── tailwind.config.js
+├── postcss.config.js
+└── README.md
+
+teknologi/stack yang digunakan:
+React + Vite
+Tailwind CSS
+SheetJS / XLSX
+Recharts
+CSS Print
+Cloudflare Pages

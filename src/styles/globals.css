@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, sans-serif;
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.edulens-modal-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: transparent transparent;
+}
+
+.edulens-modal-scroll:hover {
+  scrollbar-color: rgba(100, 116, 139, 0.35) transparent;
+}
+
+.edulens-modal-scroll::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+.edulens-modal-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.edulens-modal-scroll::-webkit-scrollbar-thumb {
+  background: transparent;
+  border-radius: 999px;
+}
+
+.edulens-modal-scroll:hover::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.35);
+}
